@@ -9,9 +9,9 @@ The group brainstormed on a few research topics. One of which was pedestrian-veh
 * a screen mounted in the front of AV that has eyes.
 
 ## Week 3
-* The main focus of this week was to learn the basics of unity. 
+The main focus of this week was to learn the basics of unity. 
 ### Things that we learnt about unity
- *We got to understand a basic overview of hierarchy of unity ( i.e. scene is parent, then game object, then components etc.). 
+* We got to understand a basic overview of hierarchy of unity ( i.e. scene is parent, then game object, then components etc.). 
 * Additionally, we learnt how to navigate around the map, view objects and its properties and were able to drive a car in the given environment. 
 * We also were able to conduct sessions where one of our group member was the host and other two were clients. This was done on 3 separate systems. Along with that, we were able to assign roles for different clients (One was driver, other was pedestrian). The demo example provided in the coupled-sim repository was used to conduct these sessions. 
 
