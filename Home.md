@@ -49,3 +49,13 @@ After that we thought of the next to do's, firstly the situations where we can s
 
 Next week we will look more into the different kind of messages and the corresponding situations. Besides we would like to add more features to the interior which can warn the driver next to the tablet screen. We will also try to finalize the waypoint circuit along these multiple situations and finally we will be looking into how to implement gathering the user input data through Unity, there should be a predefined function for that in Unity.
 
+## Week 7
+
+This week was all about finalizing our situation and finalizing this situation in Unity. The main point we would like to research is the difference between a 2 and 3 level system like we talked about in the reflection of week 6. In the first simulation it will be a 2 level system where the car can be confident or the driver has to take over (without paying attention). In the second simulation it will be the 3 level system like we talked about where we have an intermediate 'warning' so the driver can monitor the environment before it (possibly) has to take over. 
+
+We are going to implement this into unity with the following situations. In both simulations, the driver will be looking at the screen or passenger (i.e. not paying attention). Then a car dealer balloon will be on the side of the road bouncing (since its filled with air) and the driver will get a warning sign in the second simulation, however no take over since the balloon doesn't move any further. However the first simulation will stay confident since it has no intermediate step and the driver will probably not have noticed the balloon at all.
+
+Then a few blocks further there will be a car dealer balloon crossing (since it strings got loose), in the first simulation the AV will ask for an immediate take over and in the second simulation the driver will first get a warning and then a take over message. We think that the second situation will give a less chaotic reaction of the driver and can avoid the crossing balloon, we would like to confirm this with users performing the simulation.
+
+During the next week we want to have the simulation working properly, let some people perform the simulation and let them fill in a google form about what they thought of the level difference and some other added features such as the interior lights with warning colors and the font on the screen etc.
+
