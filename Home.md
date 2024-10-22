@@ -59,3 +59,7 @@ Then a few blocks further there will be a car dealer balloon crossing (since it 
 
 During the next week we want to have the simulation working properly, let some people perform the simulation and let them fill in a google form about what they thought of the level difference and some other added features such as the interior lights with warning colors and the font on the screen etc.
 
+
+## Week 8
+
+This last week we discussed some final points for the final demonstration on Friday. We discussed the last few changes we would like to make to the simulation to make it as good as possible. Besides we discussed what we will be telling around the simulation, what our general idea is what we are trying to research and which theory from the lectures we have implemented into the simulation.
